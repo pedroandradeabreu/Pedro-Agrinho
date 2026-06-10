@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho Retrô: Agro Forte & Futuro Sustentável</title>
+    <style>
+        /* --- ESTILO RETRÔ NEO-BRUTALISTA / VINTAGE --- */
+        
+        /* Reset de Margens */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --cor-vermelho: #E63946;
+            --cor-magenta: #D90429;
+            --cor-magenta-claro: #FF007F;
+            --cor-branco: #FDF0ED; /* Branco quente vintage */
+            --cor-preto: #1A1A1A;
+            --sombra-retro: 6px 6px 0px var(--cor-preto);
+            --sombra-retro-p: 3px 3px 0px var(--cor-preto);
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace, sans-serif;
+            background-color: var(--cor-vermelho);
+            background-image: radial-gradient(var(--cor-magenta) 1.5px, var(--cor-vermelho) 1.5px);
+            background-size: 24px 24px;
+            color: var(--cor-preto);
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        /* Container Principal do Site */
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--cor-branco);
+            border: 4px solid var(--cor-preto);
+            box-shadow: 12px 12px 0px var(--cor-preto);
+            padding: 40px 20px;
+        }
+
+        /* --- CABEÇALHO RETRÔ (ESTILO MANCHETE DE JORNAL) --- */
+        header {
+            text-align: center;
+            border-bottom: 8px double var(--cor-preto);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .retro-tag {
+            background-color: var(--cor-magenta-claro);
+            color: var(--cor-branco);
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 8px 16px;
+            border: 3px solid var(--cor-preto);
+            display: inline-block;
+            transform: rotate(-2deg);
+            box-shadow: var(--sombra-retro-p);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            text-transform: uppercase;
+            color: var(--cor-preto);
+            text-shadow: 4px 4px 0px var(--cor-magenta-claro);
+            line-height: 1;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        header h2 {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--cor-magenta);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-top: 3px solid var(--cor-preto);
+            border-bottom: 3px solid var(--cor-preto);
+            padding: 8px 0;
+            display: inline-block;
+            width: 100%;
+        }
+
+        /* --- CONTEXTO HISTÓRICO / INTRODUÇÃO --- */
+        .secao-retro {
+            border: 4px solid var(--cor-preto);
+            background-color: var(--cor-branco);
+            padding: 25px;
+            margin-bottom: 35px;
+            box-shadow: var(--sombra-retro);
+            position: relative;
+        }
+
+        .titulo-secao {
+            background-color: var(--cor-preto);
+            color: var(--cor-branco);
+            padding: 6px 15px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 20px;
+            transform: skew(-10deg);
+            border: 2px solid var(--cor-magenta-claro);
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        /* --- GRID DE SOLUÇÕES (ESTILO CARTAZ POP-ART) --- */
+        .grid-tecnologias {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-tecnologias {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card-retro {
+            background-color: var(--cor-branco);
+            border: 3px solid var(--cor-preto);
+            padding: 20px;
+            box-shadow: var(--sombra-retro-p);
+            transition: transform 0.2s;
+        }
+
+        .card-retro:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 6px 6px 0px var(--cor-preto);
+        }
+
+        .card-retro h3 {
+            background-color: var(--cor-magenta);
+            color: var(--cor-branco);
+            font-size: 1.1rem;
+            padding: 5px;
+            border: 2px solid var(--cor-preto);
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        /* --- DESTAQUE COM CORES RETRÔ FORTES (MAGENTA E BRANCO) --- */
+        .bloco-alerta {
+            background-color: var(--cor-magenta-claro);
+            color: var(--cor-branco);
+            border: 4px solid var(--cor-preto);
+            padding: 25px;
+            box-shadow: var(--sombra-retro);
+            margin-bottom: 35px;
+        }
+
+        .bloco-alerta h2 {
+            font-family: 'Impact', sans-serif;
+            font-size: 2rem;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            -webkit-text-stroke: 1px var(--cor-preto);
+            color: var(--cor-branco);
+        }
+
+        .bloco-alerta p {
+            color: var(--cor-preto);
+            background-color: var(--cor-branco);
+            padding: 15px;
+            border: 3px solid var(--cor-preto);
+            box-shadow: var(--sombra-retro-p);
+        }
+
+        /* --- SEÇÃO ÓRGÃOS REGULADORES --- */
+        .badge-orgao {
+            border: 2px solid var(--cor-preto);
+            padding: 5px 10px;
+            background-color: var(--cor-branco);
+            color: var(--cor-magenta);
+            font-weight: 900;
+            display: inline-block;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .orgao-item {
+            margin-bottom: 25px;
+            border-bottom: 2px dashed var(--cor-preto);
+            padding-bottom: 15px;
+        }
+
+        .orgao-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        /* --- RODAPÉ VINTAGE --- */
+        footer {
+            border-top: 8px double var(--cor-preto);
+            padding-top: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .retro-selo {
+            border: 4px solid var(--cor-preto);
+            background-color: var(--cor-magenta);
+            color: var(--cor-branco);
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 10px;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: var(--sombra-retro-p);
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            color: var(--cor-preto);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        
+        <!-- CABEÇALHO -->
+        <header>
+            <div class="retro-tag">Tópico Especial: Agrinho</div>
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <h2>O equilíbrio definitivo entre produção e ecologia</h2>
+        </header>
+
+        <!-- INTRODUÇÃO -->
+        <section class="secao-retro">
+            <span class="titulo-secao">Manchete Ecológica</span>
+            <p>A grande pergunta do século é: como manter a nossa produção agropecuária no topo do ranking global e, ao mesmo tempo, blindar as nossas florestas, rios e solo de danos irreversíveis?</p>
+            <p>O <strong>Programa Agrinho</strong> traz esta resposta à população através de dados consolidados do governo brasileiro: o segredo está na tecnologia aliada ao respeito às leis da natureza. O Agro Forte não caminha contra o Meio Ambiente, ele caminha de mãos dadas com ele.</p>
+        </section>
+
+        <!-- CARTAZ DE PRÁTICAS SUSTENTÁVEIS (GRID) -->
+        <section class="secao-retro">
+            <span class="titulo-secao">Diretrizes de Equilíbrio</span>
+            <p>Dados técnicos demonstram que as melhores soluções unem engenharia no campo e conservação ambiental ativa:</p>
+            
+            <div class="grid-tecnologias">
+                <div class="card-retro">
+                    <h3>1. Sistema ILPF</h3>
+                    <p>Integrar Lavoura, Pecuária e Floresta em um mesmo lote. Cria barreiras naturais contra pragas, protege as fontes de água e capta toneladas de gases poluentes através das árvores integradas.</p>
+                </div>
+                
+                <div class="card-retro">
+                    <h3>2. Plantio Direto</h3>
+                    <p>Sem queima ou aragem profunda do solo. A palha das colheitas antigas cobre a terra nova, prevenindo a erosão causada pelas chuvas e retendo a umidade necessária de forma limpa.</p>
+                </div>
+
+                <div class="card-retro">
+                    <h3>3. Bioinsumos</h3>
+                    <p>Defensivos biológicos no lugar dos químicos prejudiciais. A ciência nacional desenvolve microrganismos aliados do agricultor, blindando as plantações sem envenenar as abelhas e polinizadores.</p>
+                </div>
+
+                <div class="card-retro">
+                    <h3>4. Cadastro Rural (CAR)</h3>
+                    <p>O mapeamento digital que obriga o monitoramento de cada metro quadrado de Reserva Legal e Área de Preservação Permanente (APPs), garantindo obediência total ao Código Florestal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOCO ALERTA DE CORES RETRÔ (MAGENTA) -->
+        <div class="bloco-alerta">
+            <h2>Alerta de Conscientização!</h2>
+            <p>Sustentabilidade não é conversa do futuro; ela é a prática do agora. O consumidor urbano consciente exige alimentos limpos. Produtores rurais sustentáveis que respeitam as regras ecológicas encontram mercados maiores, lucros mais seguros e evitam as terríveis sanções comerciais.</p>
+        </div>
+
+        <!-- ÓRGÃOS DE SEGURANÇA E DIRETRIZES -->
+        <section class="secao-retro">
+            <span class="titulo-secao">Registros e Fontes Oficiais</span>
+            <p>Para garantir que o agro caminhe no caminho certo, as três principais potências do Governo Federal exercem papéis fundamentais de proteção e direcionamento:</p>
+
+            <div class="orgao-item">
+                <span class="badge-orgao">MAPA (Ministério da Agricultura e Pecuária)</span>
+                <p>É o órgão responsável por criar o <strong>Plano ABC+</strong>. Ele incentiva as linhas de crédito com taxas muito menores para produtores rurais que comprovadamente usam tecnologias sustentáveis de baixa emissão de carbono.</p>
+            </div>
+
+            <div class="orgao-item">
+                <span class="badge-orgao">MMA (Ministério do Meio Ambiente e Mudança do Clima)</span>
+                <p>O MMA atua na linha de frente da fiscalização inteligente. Controlando as taxas de desmatamento através de satélites avançados, o ministério delimita as fronteiras de preservação nacional impedindo o avanço ilegal da fronteira agrícola.</p>
+            </div>
+
+            <div class="orgao-item">
+                <span class="badge-orgao">ICMBio (Instituto Chico Mendes de Conservação)</span>
+                <p>O instituto administra e protege os parques nacionais e unidades ecológicas. O ICMBio garante que as áreas produtivas no entorno das reservas respeitem a fauna, a flora e os corredores ecológicos que garantem a biodiversidade brasileira viva.</p>
+            </div>
+        </section>
+
+        <!-- RODAPÉ -->
+        <footer>
+            <div class="retro-selo">AGRINHO: PRODUÇÃO QUE PRESERVA</div>
+            <p>&copy; 2026 Movimento Nacional de Educação e Consciência Ecológica.</p>
+            <p>Produzido inteiramente em padrão retrô nas paletas de cores Vermelho, Magenta e Branco.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
